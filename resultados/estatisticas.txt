@@ -1,0 +1,1 @@
+ 10000  91968 571434 dados/frasesPublico10000.txt
